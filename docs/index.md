@@ -106,7 +106,7 @@ hide:
 
   <div class="project-list">
     <article class="project-entry">
-      <h3>Faster Collision Detection for Industrial Robots</h3>
+      <h3>Accelerating Collision for Industrial Robots Using BVH</h3>
       <p class="project-technologies">CUDA · C++ · Python · Linux · NVIDIA Nsight · GCP</p>
     </article>
 
